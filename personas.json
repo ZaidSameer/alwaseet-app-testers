@@ -227,11 +227,11 @@
   {
     "id": "hussein",
     "platform": "android",
-    "profile": "Engineering student, 22, Baghdad, dark mode everywhere, taps fast, skips text, refuses the notification permission.",
+    "profile": "Engineering student, 22, Baghdad, taps fast, skips text, refuses the notification permission.",
     "goal": "Find a doctor he knows by name with search, try the filter sheet (both name orders, «متاح اليوم»), open a doctor and start a booking, then open the FAQ.",
     "locale": "ar-IQ",
     "geo": [33.3152, 44.3661],
-    "device": {"name": "Pixel 7, Android 14", "profile": "pixel_7", "android_api": 34, "font_scale": 1.0, "theme": "dark"}
+    "device": {"name": "Pixel 7, Android 14", "profile": "pixel_7", "android_api": 34, "font_scale": 1.0, "theme": "light"}
   },
   {
     "id": "abbas",
