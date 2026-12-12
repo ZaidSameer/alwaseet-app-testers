@@ -214,5 +214,32 @@
     "locale": "en-IN",
     "geo": [12.9716, 77.5946],
     "device": {"name": "Galaxy S24, Chrome (Chromium)", "emulate": "Galaxy S24", "theme": "light", "increase_contrast": true}
+  },
+  {
+    "id": "zahraa",
+    "platform": "android",
+    "profile": "Mother of two, 41, lives in Najaf, reads Arabic only, careful and slow, uses larger text.",
+    "goal": "Find a paediatrician (طب الأطفال) in Najaf, book the earliest time for her son, reach the payment screen without paying by card, then check the booking in «مواعيدي».",
+    "locale": "ar-IQ",
+    "geo": [32.0259, 44.3462],
+    "device": {"name": "Pixel 6, Android 13", "profile": "pixel_6", "android_api": 33, "font_scale": 1.3, "theme": "light"}
+  },
+  {
+    "id": "hussein",
+    "platform": "android",
+    "profile": "Engineering student, 22, Baghdad, dark mode everywhere, taps fast, skips text, refuses the notification permission.",
+    "goal": "Find a doctor he knows by name with search, try the filter sheet (both name orders, «متاح اليوم»), open a doctor and start a booking, then open the FAQ.",
+    "locale": "ar-IQ",
+    "geo": [33.3152, 44.3661],
+    "device": {"name": "Pixel 7, Android 14", "profile": "pixel_7", "android_api": 34, "font_scale": 1.0, "theme": "dark"}
+  },
+  {
+    "id": "abbas",
+    "platform": "android",
+    "profile": "Retired teacher, 67, Karbala, small old phone, very large text, little patience with technology.",
+    "goal": "Sign in, find a doctor in his governorate, understand the price and the time before booking, and say whether he trusts the app enough to book.",
+    "locale": "ar-IQ",
+    "geo": [32.6160, 44.0249],
+    "device": {"name": "Small phone, Android 11", "profile": "Nexus 5", "android_api": 30, "font_scale": 2.0, "theme": "light"}
   }
 ]
