@@ -241,5 +241,32 @@
     "locale": "ar-IQ",
     "geo": [32.6160, 44.0249],
     "device": {"name": "Small phone, Android 11", "profile": "Nexus 5", "android_api": 30, "font_scale": 2.0, "theme": "light"}
+  },
+  {
+    "id": "noor",
+    "platform": "android",
+    "profile": "Pharmacist, 29, Baghdad, books for her mother as well as herself, reads every line, normal text size.",
+    "goal": "In Baghdad, find الدكتورة هدى ستار الطائي, book her earliest time for her mother using «+ فرد آخر» (mother's name: سعاد كريم), reach the payment screen without paying by card, then check that «مواعيدي» shows the booking under the mother's name.",
+    "locale": "ar-IQ",
+    "geo": [33.3152, 44.3661],
+    "device": {"name": "Pixel 5, Android 14", "profile": "pixel_5", "android_api": 34, "font_scale": 1.0, "theme": "light"}
+  },
+  {
+    "id": "mustafa",
+    "platform": "android",
+    "profile": "Shopkeeper, 45, Basra, first time using a booking app, slightly larger text, asks himself what each price means.",
+    "goal": "Pick Basra as his governorate (change it from the list header if needed), find الدكتور محمد سعيد الحمامي, understand before booking what he pays now and at the clinic and when to come, book, reach the payment screen without paying by card, then open the booking in «مواعيدي».",
+    "locale": "ar-IQ",
+    "geo": [30.5085, 47.7804],
+    "device": {"name": "Pixel 4, Android 13", "profile": "pixel_4", "android_api": 33, "font_scale": 1.15, "theme": "light"}
+  },
+  {
+    "id": "ali",
+    "platform": "android",
+    "profile": "Taxi driver, 36, Karbala, uses the phone with one hand between rides, large text, impatient with long screens.",
+    "goal": "Find الدكتورة صفاء العبيدي in Karbala as fast as possible (try search by name and the specialty chips), book, reach the payment screen without paying by card, go back to the doctor list and pull to refresh, then search for a name that does not exist and report the empty state.",
+    "locale": "ar-IQ",
+    "geo": [32.6160, 44.0249],
+    "device": {"name": "Pixel 3a, Android 11", "profile": "pixel_3a", "android_api": 30, "font_scale": 1.5, "theme": "light"}
   }
 ]

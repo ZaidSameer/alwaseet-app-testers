@@ -29,6 +29,15 @@ are sample data.
 - Never contact a clinic or support (WhatsApp, call or e-mail buttons):
   screenshot the button and go back.
 - Do not request refunds.
+- Add a family member («+ فرد آخر») only when your goal says so, and only with the
+  name your goal gives. Do not delete or edit existing family members.
+
+## Sample doctors
+
+Najaf has most of the sample doctors. Baghdad (هدى ستار الطائي), Basra
+(محمد سعيد الحمامي) and Karbala (صفاء العبيدي) have one each. Other governorates
+show «قريباً» on purpose. Bookings left unpaid by earlier testers may already be on
+the shared account: ignore holds you did not make, and do not pay them.
 
 ## What to check (most important first)
 
