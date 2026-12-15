@@ -27,7 +27,9 @@ for pid in wanted:
     geo = p.get("geo") or [48.8566, 2.3522]
     row = {"persona": pid, "theme": d.get("theme", "light"), "locale": p.get("locale", "en-US"),
            "geo": f"{geo[0]},{geo[1]}",
-           "increase_contrast": "true" if d.get("increase_contrast") else "false"}
+           "increase_contrast": "true" if d.get("increase_contrast") else "false",
+           # Gets the TEST_CARD secret (scripts/android/type_card.py); every other persona never pays.
+           "pays": "true" if p.get("pays") is True else "false"}
     raw_filter = d.get("color_filter")
     color_filter = "" if raw_filter is None else raw_filter
     if raw_filter is not None and raw_filter != "":

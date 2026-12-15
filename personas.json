@@ -268,5 +268,34 @@
     "locale": "ar-IQ",
     "geo": [32.6160, 44.0249],
     "device": {"name": "Pixel 3a, Android 11", "profile": "pixel_3a", "android_api": 30, "font_scale": 1.5, "theme": "light"}
+  },
+  {
+    "id": "rana",
+    "platform": "android",
+    "pays": true,
+    "profile": "Teacher, 33, Najaf, pays online for everything, checks every amount before paying, normal text size.",
+    "goal": "In Najaf, book the earliest set time with الدكتور طالب المدني for herself, pay it by card on the القاصة test page (rules for paying personas in the brief), then open the ticket («التذكرة») and check that «مواعيدي» shows the booking as paid with the right doctor, day, time and amount.",
+    "locale": "ar-IQ",
+    "geo": [32.0259, 44.3462],
+    "device": {"name": "Pixel 7, Android 14", "profile": "pixel_7", "android_api": 34, "font_scale": 1.0, "theme": "light"}
+  },
+  {
+    "id": "karrar",
+    "platform": "android",
+    "pays": true,
+    "profile": "Accountant, 40, Baghdad, slightly larger text, careful with money, reads what the card page says.",
+    "goal": "In Baghdad, book الدكتورة هدى ستار الطائي (queue system) for himself, check what he pays now and at the clinic, pay by card on the القاصة test page (rules for paying personas in the brief). If the payment is refused, report the exact message, retry once, then check what the app says about the money and the hold. If it succeeds, open the ticket and the reception ticket and report what to show at the clinic.",
+    "locale": "ar-IQ",
+    "geo": [33.3152, 44.3661],
+    "device": {"name": "Pixel 6, Android 13", "profile": "pixel_6", "android_api": 33, "font_scale": 1.3, "theme": "light"}
+  },
+  {
+    "id": "sajjad",
+    "platform": "android",
+    "profile": "University student, 24, Karbala, manages his family's bookings, explores every menu.",
+    "goal": "Sign in, then explore «حسابي»: edit his profile name to «سجاد حسن», add a family member (name: زينب حسن, sister), open «رصيدي», prescriptions, tests, notifications, the legal pages and the FAQ (play one FAQ video and try full screen). Do not book or pay. Report anything confusing or broken.",
+    "locale": "ar-IQ",
+    "geo": [32.6160, 44.0249],
+    "device": {"name": "Pixel 5, Android 13", "profile": "pixel_5", "android_api": 33, "font_scale": 1.15, "theme": "light"}
   }
 ]

@@ -328,6 +328,8 @@ jobs:
           CLAUDE_CODE_OAUTH_TOKEN: ${{ (inputs.replay_traces == '' || inputs.repair != '') && secrets.CLAUDE_CODE_OAUTH_TOKEN || '' }}
           ANTHROPIC_API_KEY: ${{ (inputs.replay_traces == '' || inputs.repair != '') && secrets.ANTHROPIC_API_KEY || '' }}
           PERSONA: ${{ matrix.persona }}
+          # The payment provider's test card, only for personas with "pays": true (personas.json)
+          TEST_CARD: ${{ matrix.pays == 'true' && (inputs.replay_traces == '' || inputs.repair != '') && secrets.TEST_CARD || '' }}
           DEVICE: ${{ matrix.device }}
           FONT_SCALE: ${{ matrix.font_scale }}
           THEME: ${{ matrix.theme }}

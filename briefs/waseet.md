@@ -21,10 +21,30 @@ are sample data.
 
 ## Hard rules for this app
 
-- **Never pay by card.** Never type any card number, expiry or CVV, and never
-  open the القاصة (Al-Qaseh) card page: do not tap «ادفع … بالبطاقة» or any button
-  that opens it. You may open the payment screen and read it; that is the end of
-  the booking path. Leaving it unpaid is fine: the hold ends by itself.
+- **Never pay by card, unless your persona has `"pays": true` in personas.json.**
+  Without it: never type any card number, expiry or CVV, and never open the
+  القاصة (Al-Qaseh) card page: do not tap «ادفع … بالبطاقة» or any button that
+  opens it. You may open the payment screen and read it; that is the end of the
+  booking path. Leaving it unpaid is fine: the hold ends by itself.
+
+## Paying personas only (`"pays": true`)
+
+- Pay only on the القاصة **test** page: its address must contain
+  `pay-test.alqaseh.com` (or another `-test.alqaseh.com` host). Check the address
+  bar on a screenshot first. Any other address: do not type anything, screenshot
+  it, report it as a blocker and stop paying.
+- **Never type card digits yourself.** Focus each field, then run
+  `python3 scripts/android/type_card.py <part>` with `number`, `expiry` (MM/YY),
+  `month`, `year` (YY), `year4` or `cvv`, whichever the field asks for. Do not
+  copy the digits from a screenshot into your report or any file; write
+  «the test card» instead.
+- Never save the card, never tick «remember this card», never use Google Pay or
+  any autofill, and never use another card.
+- At most two payment attempts per persona. Report every refusal with its exact
+  message (on the card page and back in the app) and whether the app says the
+  money was taken.
+- After paying, check the ticket, «مواعيدي» and the notifications. Do not cancel
+  a paid booking and do not ask for a refund.
 - Never use another phone number than the one above.
 - Never contact a clinic or support (WhatsApp, call or e-mail buttons):
   screenshot the button and go back.
